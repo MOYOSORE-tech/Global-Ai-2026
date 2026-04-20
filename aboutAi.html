@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2{
+            color: #333;
+        }
+        p{
+            color: #555;
+            line-height: 1.6;
+        }
+        .img-container{
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        .image-wrapper {
+            flex: 1;
+            min-width: 250px;
+            max-width: 350px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: all 0.4s ease;
+        }
+        .image-wrapper:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        }
+        img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+        .image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(0, 123, 255, 0.1), rgba(0, 255, 255, 0.1));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            border-radius: 20px;
+            z-index: 1;
+        }
+        .image-wrapper:hover::before {
+            opacity: 1;
+        }
+        .image-wrapper img {
+            position: relative;
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .img-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .image-wrapper {
+                min-width: 100%;
+                max-width: 100%;
+            }
+            .image-wrapper:hover {
+                transform: translateY(-5px);
+            }
+            img:hover {
+                transform: scale(1.03);
+            }
+        }
+        li{
+            margin: 10px 0;
+        }
+            ul{
+                list-style-type: square;
+                margin-left: 20px;
+            }
+    </style>
+</head>
+<body>
+    <h2>About The Event</h2>
+    <p>Global Ai Summit is an event that brings together experts, innovators, and policy makers to explore the transformative potential of Artificial Intelligence(AI).<br>
+        As Ai continues to reshape industries and societies, summits like this provide a crucial platform for knowledge sharing,collaboration,and shaping the future of AI development.
+    </p>
+    <h3>Global Ai impact Summit</h3>
+    <p>100+ sessions,500+ global speakers. How AI can be of impact in Government organizations, Big techs, For startups, academics etc.</p>
+    <h5>Our Focuses Are:</h5>
+    <li>
+        <ul>Ai policies and governance</ul>
+        <ul>Sovereign Ai</ul>
+        <ul>Jobs and skiling</ul>
+        <ul>Public Sector Transformation</ul>
+        <ul>Global South Leadership</ul>
+        <ul>Shaping a Sustainable Ai future</ul>
+    </li>
+    <div class="img-container">
+        <div class="image-wrapper">
+            <img src="./images 10.jpeg" alt="An image showing the impact of AI in various sectors">
+        </div>
+        <div class="image-wrapper">
+            <img src="./images 9.jpeg" alt="An image illustrating the global reach of AI technologies">
+        </div>
+        <div class="image-wrapper">
+            <img src="./images 11.jpeg" alt="An image depicting the ethical considerations in AI development">
+        </div>
+    </div>
+</body>
+</html>
